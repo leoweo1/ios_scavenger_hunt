@@ -1,6 +1,6 @@
 # Project 1 - *PhotoScavengerHunt*
 
-Submitted by: **Fiyinfoluwa Afolayan**
+Submitted by: **Daniel Onwuka**
 
 **PhotoScavengerHunt** is an app that allows users to complete scavenger hunt tasks by attaching photos to them. Users can view a list of tasks, mark them as complete by adding a photo, and track where each photo was taken using location data displayed on a map.
 
@@ -11,18 +11,15 @@ Time spent: **6** hours spent in total
 The following **required** functionality is completed:
 
 - [x] App displays list of hard-coded tasks
-- [x] When a task is tapped it navigates the user to a task detail view
-- [x] When user adds photo to complete the tasks, it marks the task as complete
-- [x] When adding photo of task, the location is added
-- [x] User returns to home page (list of tasks) and the status of your task is updated to complete
+- [x] When a task is tapped, it navigates the user to a task detail view
+- [x] When the user adds a photo to complete the tasks, it marks the task as complete
+- [x] When adding a photo of task, the location is added
+- [x] User returns to home page (list of tasks), and the status of your task is updated to complete
  
 The following **optional** features are implemented:
 
-- [x] User can launch camera to snap a picture    
+- [x] User can launch the camera to snap a picture    
 
-The following **additional** features are implemented:
-
-- [ ] List anything else that you can get done to improve the app functionality!
 
 ## Video Walkthrough
 ![Project1](https://github.com/user-attachments/assets/b766ca06-3020-4cab-85fa-95f62444caef)
@@ -33,7 +30,7 @@ Describe any challenges encountered while building the app.
 
 ## License
 
-    Copyright [2025] [Fiyinfoluwa Afolayan]
+    Copyright [2026] [Daniel Onwuka]
 
     Licensed under the Apache License, Version 2.0 (the "License");
     you may not use this file except in compliance with the License.
